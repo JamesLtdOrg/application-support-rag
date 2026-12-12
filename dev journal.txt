@@ -17,9 +17,7 @@ challenging modern enterprise environment for an application support team.
 The RAG agent will pull from the documentation and code base to work on generating a triage description for incidents: outlining
 what information is needed from the user, then making determinations of the problem root causes based on information retrieved.
 
-21st Oct: I got WSL up and running. Cloned opentel demo locally onto WSL
-
-Phase	What you build	- Hours
+Build	Phase - Hours
 1. Environment	OTel demo running in Docker, telemetry landing in App Insights, a few KQL queries working	6–12
 2. Agent + code tools	Basic agent loop (CLI is fine), plus ripgrep, read_file and git tools over the demo repo	8–12
 3. App Insights	KQL query tool, plus the stack-trace-to-code lookup	8–15
